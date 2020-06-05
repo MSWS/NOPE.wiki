@@ -1,5 +1,7 @@
 The NOPE plugin is modular, you can get a reference of the NOPE plugin as follows:
 
+**You can access the Javadocs [here](http://docs.msws.xyz).**
+
 `NOPE nope = (NOPE) Bukkit.getPluginManager().getPlugin("NOPE");`
 
 You can get a specific module using `nope.getModule(Module)`. A basic usage of the API would could be:
