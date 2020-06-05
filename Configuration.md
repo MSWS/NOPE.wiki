@@ -1,7 +1,7 @@
 # Configuration
 NOPE's configuration is thorough, complex, and extremely configurable.
 
-There is an in-depth tutorial on the config available [here](https://www.youtube.com/watch?v=XVuXKsJEAkQ).
+**There is an in-depth tutorial on the config available [here](https://www.youtube.com/watch?v=XVuXKsJEAkQ).**
 
 |Key|Description|Values|
 |---|---|---|
