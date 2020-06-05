@@ -12,12 +12,4 @@ NOPE supports 1.15.X **only**. By default NOPE will not load on 1.14- servers. W
 * Custom Ban Animation
 * Complete customization of checks
 * Consistent updates and developer support
-
-## Permissions
--- Permissions --
-
-## Commands
--- Commands --
-
-## Config
--- Config --
+* Popular Ban Plugin Support
