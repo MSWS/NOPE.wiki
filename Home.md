@@ -17,7 +17,7 @@ NOPE supports 1.15.X **only**. By default NOPE will not load on 1.14- servers. W
 A YouTube video showcasing NOPE can be found [here](https://www.youtube.com/watch?v=QNumBz-Phwg).
 
 ## Support
-Please report any false flags, bugs, or suggestions here. General questions can be asked by joining [my Discord](nope.msws.xyz/discord).
+Please report any false flags, bugs, or suggestions here. General questions can be asked by joining [my Discord](http://nope.msws.xyz/discord).
 
 ## Test Server
 A public NOPE Test Server is available at **MSWS.xyz**. Note that this server may not be up-to-date.
