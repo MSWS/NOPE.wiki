@@ -9,7 +9,7 @@
 |nope.message.normal|Be notified of INGAME log messages|
 |nope.message.dev|Be sent dev messages if dev mode is enabled|
 |nope.message.update|Be notified when an update is available for NOPE|
-|nope.message.reports|Be notifeid when a player reports someone|
+|nope.message.reports|Be notified when a player reports someone|
 |nope.scoreboard|View the regular scoreboard if the scoreboard is enabled|
 |nope.scoreboard.dev|View the developer scoreboard if dev mode is enabled|
 
