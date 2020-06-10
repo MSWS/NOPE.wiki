@@ -9,6 +9,7 @@
 |nope.message.normal|Be notified of INGAME log messages|
 |nope.message.dev|Be sent dev messages if dev mode is enabled|
 |nope.message.update|Be notified when an update is available for NOPE|
+|nope.message.reports|Be notifeid when a player reports someone|
 |nope.scoreboard|View the regular scoreboard if the scoreboard is enabled|
 |nope.scoreboard.dev|View the developer scoreboard if dev mode is enabled|
 
@@ -32,6 +33,7 @@
 |toggle scoreboard|Toggle the player's own scoreboard|nope.command.toggle.scoreboard|
 |toggle gscoreboard|Toggle whether or not the scoreboard is enabled at all|nope.command.toggle.gscoreboard|
 |toggle notifications|Toggle if the player receives INGAME log notifications|nope.command.toggle.notifications|
+|toggle reports|Toggle if the player receives report notifications|nope.command.toggle.reports|
 |toggle dev|Toggle the plugin's developer mode|nope.command.toggle.dev|
 |toggle log|Toggle how the plugin logs logs|nope.command.toggle.log|/nope toggle log NONE|
 |toggle updatechecker|Toggle the plugin's update checker|nope.command.toggle.updatechecker|
