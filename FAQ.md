@@ -16,3 +16,6 @@ Please make sure you are not bypassing any flags. **You should not be OPped**, t
 
 ### How do I unban someone?
 NOPE hooks into any ban plugins the server has. Generally most ban plugins allow unbanning a player with the command /unban [player]. If you do not have a ban plugin, the vanilla unban command is /pardon [Player].
+
+### If my server is X version but it supports X-X will NOPE work?
+NOPE is intended to be used on a pure 1.15 server. Assuming the server version is 1.15 it **most likely** will work perfectly fine with other clients, however do note that pre-1.15 version **are not supported**.
