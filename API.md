@@ -14,11 +14,3 @@ group.add(new BanAction(nope, -1, "Custom Ban Reason"));
 
 nope.getModule(ActionManager.class).addAction("Default", group);
 ```
-
-Note that NOPE contains a few custom events. More are likely to be added in the future.
-
-* PlayerFlagEvent
-* PlayerOptionChangeEvent
-* AnimationEndEvent
-* AnimationStartEvent
-* OptionChangeEvent
