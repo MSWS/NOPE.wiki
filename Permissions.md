@@ -31,7 +31,7 @@
 |warn [Player] h:[Hack] v:[VL]|Manually flag a player|nope.command.warn|/nope warn MSWS h:Test v:50|
 |trust|View your own trust factor|nope.command.trust|
 |trust <Player>|View other player's trust factor|nope.command.trust.others|/trust MSWS|
-|report [Player] [Reason]|Report a player for cheating|nope.command.report|/report MSWS Flying|
+|report [Player] [Reason]|Report a player for cheating|nope.command.report|/nope report MSWS Flying|
 |toggle [Setting]|Toggle specific settings for the player/plugin|nope.command.toggle|
 |toggle scoreboard|Toggle the player's own scoreboard|nope.command.toggle.scoreboard|
 |toggle gscoreboard|Toggle whether or not the scoreboard is enabled at all|nope.command.toggle.gscoreboard|
